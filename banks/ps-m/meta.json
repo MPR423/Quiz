@@ -1,0 +1,70 @@
+{
+ "id": "ps-m",
+ "order": 120,
+ "group": "外科",
+ "title": "小兒外科・複選題庫",
+ "short": "小外複選",
+ "type": "multi",
+ "taxonomy": "surg",
+ "sub_default": "小兒外科",
+ "source": "sources/小兒外科_複.pdf",
+ "parser": "parse_surg",
+ "fixes": {
+  "ps-m-026": [
+   [
+    "突會",
+    "突然會"
+   ]
+  ],
+  "ps-m-033": [
+   [
+    "Torsin of the testis",
+    "Torsion of the testis"
+   ]
+  ],
+  "ps-m-036": [
+   [
+    "组織",
+    "組織"
+   ],
+   [
+    "维持",
+    "維持"
+   ]
+  ],
+  "ps-m-037": [
+   [
+    "给予",
+    "給予"
+   ],
+   [
+    "卧床",
+    "臥床"
+   ]
+  ],
+  "ps-m-041": [
+   [
+    "Dudenal",
+    "Duodenal"
+   ]
+  ],
+  "ps-m-042": [
+   [
+    "omphalomesentaric",
+    "omphalomesenteric"
+   ]
+  ],
+  "ps-m-052": [
+   [
+    "腹部超音對",
+    "腹部超音波對"
+   ]
+  ],
+  "ps-m-057": [
+   [
+    "黃膽指數",
+    "黃疸指數"
+   ]
+  ]
+ }
+}

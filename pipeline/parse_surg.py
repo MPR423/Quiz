@@ -5,16 +5,37 @@ Usage: python pipeline/parse_surg.py <pdf> <out.json> [<imgdir>]   (normally cal
 Columns (landscape A4): 科別 | 題目類別 | 題號 | 題目(含選項) | 答案 | 出題參考
 Column x-ranges are detected from the header row on each page.
 """
-import json, re, sys
+import json, os, re, sys
 import pymupdf
 
 SRC, OUT = sys.argv[1], sys.argv[2]
-IMGDIR = sys.argv[3] if len(sys.argv) > 3 else None  # interface parity with parse_em; figures not extracted yet
+IMGDIR = sys.argv[3] if len(sys.argv) > 3 else None  # embedded figures are saved here as qNNN_k.<ext>
 doc = pymupdf.open(SRC)
-img_pages = [p.number + 1 for p in doc if p.get_images()]
-if img_pages:
-    print("WARN this PDF has embedded images on pages", img_pages,
-          "- parse_surg does not extract figures; check whether questions need them (see parse_em.py for how)")
+
+def page_images(page):
+    """Embedded images on the page as (xref, rect), top to bottom."""
+    out = []
+    for info in page.get_images(full=True):
+        for r in page.get_image_rects(info[0]):
+            if r.width > 20 and r.height > 20:
+                out.append((info[0], r))
+    return sorted(out, key=lambda t: (t[1].y0, t[1].x0))
+
+def save_image(xref, rect, page, fname_base):
+    """Write the original image stream (no recompression); fall back to a page crop."""
+    os.makedirs(IMGDIR, exist_ok=True)
+    try:
+        raw = doc.extract_image(xref)
+    except Exception:
+        raw = None
+    if raw and raw.get("ext") in ("jpeg", "jpg", "png"):
+        ext = "jpg" if raw["ext"] in ("jpeg", "jpg") else "png"
+        fname = f"{fname_base}.{ext}"
+        open(os.path.join(IMGDIR, fname), "wb").write(raw["image"])
+    else:
+        fname = f"{fname_base}.png"
+        page.get_pixmap(clip=rect, dpi=220).save(os.path.join(IMGDIR, fname))
+    return fname
 
 SUB = str.maketrans("0123456789+-", "₀₁₂₃₄₅₆₇₈₉₊₋")
 SUP = str.maketrans("0123456789+-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻")
@@ -107,12 +128,21 @@ for page in doc:
             ref = join(ref, line_text(ln).strip())
         ans = "".join(s["text"].strip() for s in sorted(asp, key=lambda s: (s["y0"], s["x0"])))
         cat = " ".join(line_text(ln).strip() for ln in group_lines(csp))
-        questions.append({"no": no, "page": page.number + 1, "cat": cat,
+        imgs = []
+        if IMGDIR:
+            for xref, r in page_images(page):
+                if y_top <= r.y0 < y_bot and r.x0 >= x_q - 20:
+                    imgs.append(save_image(xref, r, page, f"q{no:03d}_{len(imgs) + 1}"))
+        questions.append({"no": no, "page": page.number + 1, "cat": cat, "images": imgs,
                           "stem": re.sub(r"[ \t]+", " ", stem).strip(),
                           "options": [re.sub(r"[ \t]+", " ", o) for o in opts],
                           "answer": ans, "ref": ref})
 
 nos = [q["no"] for q in questions]
+print("with images:", [(q["no"], len(q["images"])) for q in questions if q["images"]])
+n_emb = sum(len(page_images(p)) for p in doc)
+if n_emb != sum(len(q["images"]) for q in questions):
+    print("WARN", n_emb, "embedded images but", sum(len(q["images"]) for q in questions), "assigned to questions")
 print("questions:", len(questions), "range", min(nos), max(nos))
 print("missing:", sorted(set(range(1, max(nos) + 1)) - set(nos)),
       "dups:", sorted({n for n in nos if nos.count(n) > 1}))

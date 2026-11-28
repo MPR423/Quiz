@@ -1,0 +1,846 @@
+[
+ {
+  "no": 1,
+  "stem": "下列關於先天性後外側橫膈疝之敘述何者為錯？",
+  "options": [
+   "好發於右側",
+   "多有疝氣囊包覆",
+   "患者之肺動脈壓力較一般新生兒為高",
+   "罕見伴隨有開放性動脈導管",
+   "可用面罩式正壓呼吸輔助"
+  ],
+  "answer": "ABDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p 817-819",
+  "images": []
+ },
+ {
+  "no": 2,
+  "stem": "新生兒第一天即被發現罹患有先天性後外側橫膈疝並有呼吸窘迫，則其治療包括？",
+  "options": [
+   "早期穩定",
+   "氣管內插管",
+   "胃減壓",
+   "高壓低頻呼正壓呼吸輔助",
+   "可用面罩式正壓呼吸輔助"
+  ],
+  "answer": "ABC",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p 817-819",
+  "images": []
+ },
+ {
+  "no": 3,
+  "stem": "腸套疊在診斷上有哪些特殊的發現？",
+  "options": [
+   "右上腹有一可觸到的腫塊",
+   "排出“red currant jelly”樣的大便",
+   "超音波有“target”sign",
+   "肛門指診必可摸到腫塊",
+   "有吐血的現象"
+  ],
+  "answer": "ABC",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1093-1110",
+  "images": []
+ },
+ {
+  "no": 4,
+  "stem": "壞死性腸炎的認知與早期診斷相當重要，下列敘述何者為正確？",
+  "options": [
+   "早產兒開始進食後應密切觀察",
+   "最早的臨床症狀為腹脹",
+   "“Pneumatosis intestinalis”是X光診斷有壞死性腸炎之specific finding",
+   "X光片有時可看到portal venous gas",
+   "“Fixed intestinal loop”在系列的腹部X光片出現，是不好的現象"
+  ],
+  "answer": "ABCDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1187-1204",
+  "images": []
+ },
+ {
+  "no": 6,
+  "stem": "有關膽道閉鎖（biliary atresia）治療之敘述，下列何者正確？",
+  "options": [
+   "以葛西氏手術為主（Kasai portoenterostomy）",
+   "手術後黃疸完全消退比率為80﹪",
+   "手術後黃疸完全消退者肝臟仍可能持續硬化",
+   "手術後黃疸持續嚴重者必須及早接受肝臟移植評估",
+   "葛西氏手術後最常見之併發症為膽管炎（cholangitis）"
+  ],
+  "answer": "ACDE",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p679",
+  "images": []
+ },
+ {
+  "no": 7,
+  "stem": "有關兒童膀胱輸尿管逆流（vesicoureteral reflux）之敘述，下列何者正確？",
+  "options": [
+   "常引起泌尿道感染及急性腎盂炎",
+   "必須考慮病患是否有神經性膀胱（neurogenic bladder）",
+   "輕度之逆流（grade I, II）可以嘗試內科保守療法",
+   "手術成功率大於90﹪",
+   "確定診斷必須靠IVP"
+  ],
+  "answer": "ABCD",
+  "ref": "Pediatric Surgery (edited by O’neill, Rowe, Grosfeld, Fonkalsrud, and Coran), 7th ed., p1427-1439; Pediatric urology 2nd ed, John P. Gearhart, P301",
+  "images": []
+ },
+ {
+  "no": 8,
+  "stem": "有關十二指腸閉鎖（duodenal atresia）之敘述，下列何者正確？",
+  "options": [
+   "嘔吐物以膽汁為主",
+   "KUB可見double bubble sign",
+   "合併唐氏症機率約為三分之一",
+   "手術為胃空腸接合術（gastrojejunostomy）",
+   "不需手術治療即可自癒"
+  ],
+  "answer": "ABC",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1051-1057",
+  "images": []
+ },
+ {
+  "no": 9,
+  "stem": "有關兒童淋巴管瘤（Lymphangioma）的敘述，下列何者正確？",
+  "options": [
+   "較血管瘤發生率高",
+   "囊狀水瘤（Cystic Lymphangioma）常侵犯頸部的後三角區域、腋窩",
+   "臨床表現通常是柔軟具波動感，沒有壓痛的腫塊，皮膚外觀正常",
+   "淋巴管瘤的界限較血管瘤明顯，容易自行消退",
+   "淋巴管瘤時常侵犯到鄰近的組織，沿著血管和神經生長而造成類似侵潤性腫瘤的外觀，感染時易造成淋巴管炎"
+  ],
+  "answer": "BCE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1165",
+  "images": []
+ },
+ {
+  "no": 11,
+  "stem": "下述有關畸胎瘤（teratoma）之描述，何者為恰當？",
+  "options": [
+   "嚴格說必須具有三個胚胎層衍生之組織",
+   "最好發於卵巢或睪丸",
+   "最多的惡性組織為choriocarcinoma",
+   "手術切除是最佳選擇",
+   "胎兒蛋白（A-Fetoprotein）及β-HCG (Beta-Human Chorionic Gonadotropin)是重要的腫瘤指標"
+  ],
+  "answer": "ADE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p507-516",
+  "images": []
+ },
+ {
+  "no": 12,
+  "stem": "下列何者為食道閉鎖新生兒較常見情況？",
+  "options": [
+   "術後發生胃食道逆流",
+   "早產或體重過輕",
+   "產前母體羊水過多（polyhydramnios）",
+   "唐氏症（Down syndrome）",
+   "脊椎骨異常"
+  ],
+  "answer": "ABCE",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p438",
+  "images": []
+ },
+ {
+  "no": 13,
+  "stem": "有關腐蝕性食道狹窄（corrosive esophageal stricture）之敘述，下列何者不正確？",
+  "options": [
+   "強鹼一般比強酸更容易造成深度食道的傷害",
+   "多數小孩誤食腐蝕性物質後，立即發生明顯之症狀，如心跳加速，流口水",
+   "此種患者的治療，首先維持呼吸道通暢，及血液循環的穩定",
+   "宜立即用適合之溶液洗胃，中和誤食之酸鹼",
+   "宜立即施行食道攝影，檢查食道及胃損傷程度"
+  ],
+  "answer": "BDE",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p341",
+  "images": []
+ },
+ {
+  "no": 14,
+  "stem": "有關小孩肛門廔管之敘述，下列何者為非？",
+  "options": [
+   "男孩較多",
+   "多半為先天性",
+   "外科療法非主要的",
+   "抗生素為主要治療方法",
+   "可先有肛門旁膿瘍( perianal abscess)的臨床表現"
+  ],
+  "answer": "CD",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1318",
+  "images": []
+ },
+ {
+  "no": 15,
+  "stem": "下列有關先天性橫膈疝氣（congenital diaphragmatic hernia）何者為非？",
+  "options": [
+   "最常見的類型是在Morgagni氏孔",
+   "病患的腹部通常膨脹的很大",
+   "最常見的致死原因是持續肺高壓（persistent pulmonary hypertension）或持續胎兒循環（persistent fetal circulation）",
+   "通常需要氣管插管行正壓呼吸",
+   "不論病患情況多差，都須緊急開刀手術修補橫膈缺損"
+  ],
+  "answer": "ABE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p 817-819",
+  "images": []
+ },
+ {
+  "no": 16,
+  "stem": "一剖腹產男嬰，外觀發現胃、小腸及大腸皆露於腹壁之外，下列何者為是？",
+  "options": [
+   "可能的診斷是裂腹畸形（gastroschisis）",
+   "可能的診斷是臍膨出破裂（ruptured omphalocele）",
+   "可能需要用人工腹膜",
+   "可能合併其他器官異常",
+   "裂腹畸形之腹壁破孔通常發生在肚臍的左側"
+  ],
+  "answer": "ABCD",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p87",
+  "images": []
+ },
+ {
+  "no": 17,
+  "stem": "下列有關裂腹畸形（gastroschisis）的敘述，何者為是？",
+  "options": [
+   "無囊狀包被",
+   "裂孔多在肚臍左側",
+   "懷孕期間抽煙喝酒或服用aspirin類藥物，會增加裂腹畸形的可能",
+   "根據歐洲的流行病學調查，愈年輕的產婦（< 20歲）愈容易生出裂腹畸形的嬰兒",
+   "產前胎兒超音波及母親血中CEA是例行性的篩檢"
+  ],
+  "answer": "ACD",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p87",
+  "images": []
+ },
+ {
+  "no": 18,
+  "stem": "下列何者是腸道迴轉不全（malrotation）之特色？",
+  "options": [
+   "Ladd's band",
+   "主要的併發症是中腸扭轉（Midgut volvulus）",
+   "上腸胃道攝影（UGI）可能會出現\"corkscrew\"現象",
+   "鋇劑攝影（barium enema）會發現盲腸位置異常",
+   "乃胚胎時期腸道迴轉出了問題"
+  ],
+  "answer": "ABCDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1113-1117",
+  "images": []
+ },
+ {
+  "no": 19,
+  "stem": "有關腸道迴轉不全（malrotation）下列何者為真？",
+  "options": [
+   "當產生中腸扭轉（midgut volvulus），會嘔吐無膽汁之胃液",
+   "中腸扭轉多發生在出生後第一個月之內",
+   "臨床表現變化多",
+   "中腸扭轉是外科急症",
+   "診斷常要靠放射線之腸道鋇劑攝影幫助"
+  ],
+  "answer": "BCDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1113-1117",
+  "images": []
+ },
+ {
+  "no": 20,
+  "stem": "嬰兒型幽門肥厚症的臨床表現為？",
+  "options": [
+   "開始發作（onset）的年齡多在二至八週大",
+   "有時會吐出咖啡樣之胃液",
+   "長時間發病，會有脫水現象",
+   "自開始有症狀，嘔吐會愈來愈厲害",
+   "早產兒開始出現症狀的年齡也較晚"
+  ],
+  "answer": "ABCDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1021-1028",
+  "images": []
+ },
+ {
+  "no": 21,
+  "stem": "下列有關ureteropelvic junction (UPJ) obstruction的敘述，何者是錯誤的？",
+  "options": [
+   "目前大部份UPJ obstruction都在產前檢查發現",
+   "高度的膀胱輸尿管逆流可造成UPJ obstruction",
+   "通常是完全阻塞",
+   "睪丸腫痛是症狀之一",
+   "在新生兒，intravenous pyelogram是最準確的診斷方法"
+  ],
+  "answer": "CDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1165; Pediatric urology 2nd ed, John P. Gearhart, P248",
+  "images": []
+ },
+ {
+  "no": 22,
+  "stem": "有關膽道閉鎖症（Biliary atresia）的敘述，下列何者正確？",
+  "options": [
+   "大便呈灰白色（Clay color）",
+   "須與新生兒肝炎區別診斷",
+   "目前仍以葛西氏手術（Kasai hepaticoportoenterostomy）為主",
+   "預後良好",
+   "Kasai手術無效，則需考慮肝臟移植"
+  ],
+  "answer": "ABCE",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p679",
+  "images": []
+ },
+ {
+  "no": 23,
+  "stem": "有關兒童肝母細胞瘤（hepatoblastoma），下列敘述何者正確？",
+  "options": [
+   "男孩比女孩多",
+   "胎兒蛋白（Alpha-fetoprotein）數值上昇",
+   "一定有黃疸",
+   "外科手術切除合併化學治療是最佳方法",
+   "Beckwith-Wiedemann氏症候者較易得"
+  ],
+  "answer": "ABDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p466",
+  "images": []
+ },
+ {
+  "no": 24,
+  "stem": "診斷為Necrotizing enterocolitis的新生兒，正確的處置包括？",
+  "options": [
+   "應禁食，胃減壓",
+   "應給予廣效抗生素",
+   "都應立即剖腹探查",
+   "應給予靜脈營養支持治療",
+   "應密切觀察酸中毒，電解質及X光變化"
+  ],
+  "answer": "ABDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1187-1204",
+  "images": []
+ },
+ {
+  "no": 25,
+  "stem": "有關neonatal necrotizing enterocolitis (NEC)的病人下列那些情形需手術治療？",
+  "options": [
+   "pneumoperitoneum",
+   "positive results on paracentesis",
+   "erythema of abdominal wall",
+   "abdominal mass",
+   "pneumatosis intestinalis"
+  ],
+  "answer": "ABCD",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1187-1204",
+  "images": []
+ },
+ {
+  "no": 26,
+  "stem": "一歲男嬰，長的白胖健康，最近兩週來有感冒症狀。某日夜裡，突會一陣一陣尖叫哭鬧難以安撫，安睡一段時間後又會哭鬧，餵食後發生帶有膽汁之嘔吐。後來媽媽發現他有腹脹，同時有發燒，因此到急診部求助。請問下列那幾項為正確？",
+  "options": [
+   "診斷可以是腸套疊, 或腹股溝疝氣卡住",
+   "大便若像草莓果醬，最可能診斷是腸套疊",
+   "若為腸套疊，腹部超音波可發現Target sign或Pseudokidney sign",
+   "腸套疊的病患，初步治療方式，均應用鋇劑灌腸復位法",
+   "腸套疊之發生一定有leading point之病理構造"
+  ],
+  "answer": "ABC",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1093-1110",
+  "images": []
+ },
+ {
+  "no": 27,
+  "stem": "足月出生一個月大女嬰，餵食及生長情況正常，但有持續性黃疸現象，大便顏色從出生後一直呈現灰白色，小便則一直呈茶褐色，最近黃疸有明顯增加趨勢。請問下列項目那幾項為正確？",
+  "options": [
+   "新生兒黃疸，應考慮到生理性黃疸",
+   "持續性黃疸，應考慮到先天性膽道閉鎖",
+   "超音波若發現肝臟下方有5×3公分囊腫，應考慮到先天性膽道閉鎖",
+   "先天性膽道閉鎖病患，在年齡6個月內接受手術治療，治癒率較高",
+   "先天性膽道閉鎖病患接受Kasai procedure（葛西）手術後，若仍持續黃疸，可考慮肝臟移植手術"
+  ],
+  "answer": "ABE",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p679",
+  "images": []
+ },
+ {
+  "no": 28,
+  "stem": "小兒腹部鈍挫性外傷時需要做探查剖腹術的適應症有那些？",
+  "options": [
+   "雖有積極輸液治療，生命徵相持續不穩定",
+   "腹膜腔內有空氣",
+   "腎臟三度裂傷",
+   "膀胱破裂",
+   "後腹腔出血"
+  ],
+  "answer": "ABD",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p236",
+  "images": []
+ },
+ {
+  "no": 29,
+  "stem": "下列有關小兒脾臟受傷之敘述何者正確？",
+  "options": [
+   "大多為腹部鈍挫性外傷造成",
+   "大多需要手術",
+   "手術時應先考慮脾臟修補或脾臟部分切除",
+   "脾臟全切除可能導致小兒免疫系統功能不全",
+   "大腸桿菌為引發脾臟切除後敗血症之主要菌種"
+  ],
+  "answer": "ACD",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p236",
+  "images": []
+ },
+ {
+  "no": 30,
+  "stem": "胸鎖乳突肌纖維化造成之斜頸需要手術治療的情況為？",
+  "options": [
+   "剛發現時胸鎖乳突肌纖維化硬塊大於三公分",
+   "持續性的頭部轉動受限",
+   "胸鎖乳突肌持續較緊 ，且臉部不對稱越來越明顯",
+   "一歲之後仍見斜頸現象",
+   "出現斜頭症（Plagiocephaly）"
+  ],
+  "answer": "BCD",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p763",
+  "images": []
+ },
+ {
+  "no": 31,
+  "stem": "有關治療裂腹畸形（gastroschisis）與臍膨出（omphalocele）的敘述，何者為是？",
+  "options": [
+   "避免失水失溫為初步處理運送中非常重要之一環",
+   "裂腹畸形術後常有腸阻塞（ileus）之問題",
+   "為了降低腸阻塞機會，可採取分段式手術",
+   "新生兒呼吸器與全營養靜脈輸液大大的提高了兩者的存活率",
+   "在現代新生兒加護醫療下，臍膨出之存活率比裂腹畸形高"
+  ],
+  "answer": "ABD",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p87",
+  "images": []
+ },
+ {
+  "no": 32,
+  "stem": "有關兒童腹股溝疝氣發生率的敘述，何者為是？",
+  "options": [
+   "平均發生率約10-12﹪",
+   "男生比女生多",
+   "左側比右側多",
+   "早產兒比足月產兒比率高",
+   "父母有則兒女患率高"
+  ],
+  "answer": "BDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1165",
+  "images": []
+ },
+ {
+  "no": 33,
+  "stem": "有關睪丸扭曲（Torsin of the testis）的敘述，何者為是？",
+  "options": [
+   "發生的高峰期在小學年齡",
+   "Radioisotope scan與 Doppler ultrasound可幫助診斷",
+   "確立診斷為執行手術的必要條件",
+   "新生兒期的睪丸扭轉，其睪丸絶大多數因無法及時治療而壞死萎縮",
+   "保留缺血受傷的睪丸，可能引發自體免疫影響精子產生"
+  ],
+  "answer": "BDE",
+  "ref": "Pediatric urology 2nd ed, John P. Gearhart, P585; Pediatric Surgery 7th ed, Arnold G. Coran, p1014",
+  "images": []
+ },
+ {
+  "no": 34,
+  "stem": "有關精索靜脈曲張（Varicocele）的敘述，何者為是？",
+  "options": [
+   "右側比左側多",
+   "發生在小學年齡很少，青春期開始快速增加",
+   "持續精索靜脈曲張會影響睪丸功能",
+   "同時高位結紮精索動靜脈很容易造成睪丸萎縮",
+   "以腹腔鏡方式結紮已廣為應用，效果亦佳"
+  ],
+  "answer": "BCE",
+  "ref": "Pediatric urology 2nd ed, John P. Gearhart, P338; Pediatric Surgery 7th ed, Arnold G. Coran, p1016",
+  "images": []
+ },
+ {
+  "no": 35,
+  "stem": "有關膀胱輸尿管逆流（VesicoUreteral Reflux, VUR）的敘述，何者為是？",
+  "options": [
+   "主要原因為膀胱壓力太大",
+   "在嬰幼兒尿路感染患者中，需考慮膀胱輸尿管逆流",
+   "往往因尿路感染後而才被診斷出來",
+   "高度膀胱輸尿管逆流常合併腎臟病變，未來可能導致高血壓",
+   "多數需要手術治療"
+  ],
+  "answer": "BCD",
+  "ref": "Pediatric Surgery (edited by O’neill, Rowe, Grosfeld, Fonkalsrud, and Coran), 7th ed., p1427-1439; Pediatric urology 2nd ed, John P. Gearhart, P301",
+  "images": []
+ },
+ {
+  "no": 36,
+  "stem": "對於低血容性休克(hypovolemic shock)的小兒病人，為了維持正常组織灌流tissue perfusion，以下何者為是?",
+  "options": [
+   "需放置導尿管監測尿液",
+   "嬰幼兒需维持尿液量至少 1ml /kg/ hr",
+   "兒童需维持尿液量至少 1ml/kg/hr",
+   "青少年需维持尿液量至少 0.5ml/kg/hr",
+   "輸液優先選擇為Lactated Ringer's solution"
+  ],
+  "answer": "ACDE",
+  "ref": "Sabiston Textbook of Surgery, 20th Ed, P1894",
+  "images": []
+ },
+ {
+  "no": 37,
+  "stem": "五歲男童因車禍，腹部鈍挫傷被送來急診。神智清楚，臉色蒼白，心跳160/min，血壓 70/50mmHg, 上腹壓痛，CT可見肝臟裂傷。緊急處理以下何者為是？",
+  "options": [
+   "先给予20ml/kg lactated Ringer's solution",
+   "若輸液後,心跳血壓未恢復，可再bolus輸液一次",
+   "若輸液40ml/kg後，心跳血壓未恢復，可给予輸血10 -20ml /kg packed red blood cells.",
+   "血壓穩定後,應入手術室修補肝臟裂傷",
+   "血壓穩定後，需嚴格卧床觀察"
+  ],
+  "answer": "ABCE",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p236",
+  "images": []
+ },
+ {
+  "no": 38,
+  "stem": "耳前廔管（Preauricular sinus）之敘述，下列何者正確？",
+  "options": [
+   "是一個先天性發育異常，患者在耳廓上方和臉交接處有一小洞，",
+   "耳前廔管是在胚胎發育的第六週第一對和第二對鰓弓癒合不完全而形成",
+   "屬不完全的自體顯性遺傳，罹患率約1％",
+   "易遭細菌感染，應預防性手術切除",
+   "遭細菌感染流膿、腫痛，應先引流膿瘍"
+  ],
+  "answer": "ABCE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p738",
+  "images": []
+ },
+ {
+  "no": 39,
+  "stem": "中頸部腫塊如圖，可能診斷包含：",
+  "options": [
+   "Submental lymphadenopathy",
+   "Midline dermoid cysts",
+   "Midline ectopic thyroid tissue",
+   "Thyroglossal duct cyst",
+   "Cystic hydroma"
+  ],
+  "answer": "ABCD",
+  "images": [
+   "q039_1.jpg"
+  ],
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p763"
+ },
+ {
+  "no": 40,
+  "stem": "出生一天大的男生 嘔吐物含膽汁，不可能的診斷包括：",
+  "options": [
+   "食道閉鎖",
+   "十二指腸閉鎖",
+   "小腸閉鎖",
+   "巨結腸症",
+   "幽門肥厚"
+  ],
+  "answer": "AE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p897, 1052, 1059, 1265, 1022",
+  "images": []
+ },
+ {
+  "no": 41,
+  "stem": "出生兩天的女童，腹脹嘔吐，腹部Ｘ光呈現多個脹大小腸，鑑別診斷需包括何者？",
+  "options": [
+   "Dudenal atresia",
+   "Ileum atresia",
+   "Meconium ileus",
+   "Small left colon syndrome",
+   "Hirschsprung’s disease"
+  ],
+  "answer": "BCDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p897, 1052, 1059, 1265, 1022",
+  "images": []
+ },
+ {
+  "no": 42,
+  "stem": "梅克爾憩室Meckel's Diverticulum之敘述，下列何者正確？",
+  "options": [
+   "主要因胚胎發育過程中，omphalomesentaric duct退化不全所形成",
+   "大多數位於遠端回腸腸系膜對側緣(antimesenteric border)",
+   "血液供應來自腸系膜上動脈之單獨分支",
+   "可出現異位黏膜組織，最常見胃黏膜組織，其次是胰腺組織",
+   "小兒患者主要表現為上消化道出血"
+  ],
+  "answer": "ABCD",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1085-1092",
+  "images": []
+ },
+ {
+  "no": 43,
+  "stem": "先天性巨結腸症(Hirschsprung's disease) 之敘述，下列何者正確？",
+  "options": [
+   "只侵犯直腸及乙狀結腸部位的約佔90%",
+   "腸壁的自主神經叢(Auerbach’s plexus )缺乏神經節細胞",
+   "黏膜下層(submucosal)都有神經節細胞的存在",
+   "臨床多以功能性腸阻塞 (functional distal intestinal obstruction)來表現",
+   "嬰兒的臨床表現以腹脹及延遲或未解胎便為主"
+  ],
+  "answer": "BDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1265-1277",
+  "images": []
+ },
+ {
+  "no": 44,
+  "stem": "先天性巨結腸症(Hirschsprung's disease)，年齡較大小孩的臨床表現之敘述，下列何者正確？",
+  "options": [
+   "有含膽汁的嘔吐",
+   "腹脹",
+   "便秘",
+   "滲便 (fecal overflow)",
+   "輕度營養不良、體重過輕"
+  ],
+  "answer": "BCDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1265-1277",
+  "images": []
+ },
+ {
+  "no": 45,
+  "stem": "先天性巨結腸症(Hirschsprung’s disease)的診斷之敘述，下列何者正確？",
+  "options": [
+   "大腸鋇劑攝影對於移形帶(transitional zone)的診斷上,極有貢獻",
+   "嬰兒可以抽吸方式來 (rectal suction biopsy)，在不需要麻醉的情況下即可進行做切片檢查",
+   "黏膜層的切片檢查認為是很有診斷價值的",
+   "切片的位置必須在肛門齒狀線2 到 3 公分以上",
+   "病理切片可以發現缺乏神經節細胞的存在，及神經纖維的大量增生"
+  ],
+  "answer": "ABDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1265-1277",
+  "images": []
+ },
+ {
+  "no": 46,
+  "stem": "有關ureteral duplication的敍述，以下何項為是？",
+  "options": [
+   "Complete duplication比較常見",
+   "Complete duplication出現相關症狀的機會比較多",
+   "Incomplete duplication常合併vesicoureteral reflux",
+   "Ureterocele 常發生在complete ureteral duplication",
+   "Complete ureteral duplication的男性出現相關症狀的機會比女性多"
+  ],
+  "answer": "BD",
+  "ref": "Pediatric surgery 7th ed. Arnold G. Coran 2012 Chapter 115 p1441-1447",
+  "images": []
+ },
+ {
+  "no": 47,
+  "stem": "Dysfunctional elimination syndrome的兒童可見？",
+  "options": [
+   "排尿時膀胱壓力較高",
+   "餘尿較多",
+   "頻尿",
+   "排出軟便",
+   "尿路感染"
+  ],
+  "answer": "ABCE",
+  "ref": "Pediatric surgery 7th ed. Arnold G. Coran 2012 Chapter 116 p1462",
+  "images": []
+ },
+ {
+  "no": 48,
+  "stem": "一名出生體重為1200g早產兒，出生後不久發生口吐白沫、呼吸窘迫，抽痰過程發現抽痰管無法到達胃部，下列何者為是？",
+  "options": [
+   "為改善呼吸窘迫，須第一時間使用復甦球給氧氣",
+   "最常見的是Gross Type C的TEF + EA",
+   "KUB發現腹部無空氣，可以確定是Gross Type C的TEF+ EA",
+   "需排除VACTERL association的可能性",
+   "他接下來要做的手術是胃造口手術"
+  ],
+  "answer": "BDE",
+  "ref": "Pediatric surgery 7th ed. Arnold G. Coran 2012 Chapter 115 p438",
+  "images": []
+ },
+ {
+  "no": 49,
+  "stem": "14歲的男孩來門診看診，胸廓狀況如圖，下列敘述何者有誤？",
+  "options": [
+   "診斷為Pectus carinatum",
+   "可能在嬰兒時期就看到症狀",
+   "其異常的範圍主要在肋骨軟骨部分",
+   "絕大部分此症的孩子從小就因為心肺壓迫而有易喘的症狀",
+   "因為有心肺壓迫的疑慮，此症的孩子都需要手術治療"
+  ],
+  "answer": "ADE",
+  "images": [
+   "q049_1.jpg"
+  ],
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed. 2019, p302"
+ },
+ {
+  "no": 50,
+  "stem": "一名早產新生兒，出生體重1560g，出生後不久發生呼吸窘迫、口吐白沫，抽吸管無法深入到胃部，KUB發現腹部無空氣，請問可能是哪種型態的食道閉鎖？",
+  "options": [
+   "Gross Type A",
+   "Gross Type B",
+   "Gross Type C",
+   "Gross Type D",
+   "Gross Type E"
+  ],
+  "answer": "AB",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed. 2019, p438",
+  "images": []
+ },
+ {
+  "no": 51,
+  "stem": "四個月大足月產男嬰，出生體重3200g，出生之後狀況正常，昨天半夜開始哭鬧不停，同時合併膽汁性嘔吐，今天早上送來急診時相當嗜睡，有Scaphoid abdomen，下列何者為真？",
+  "options": [
+   "此症大多發生在出生後六個月之內",
+   "鋇劑上消化道攝影可以幫助診斷",
+   "這孩子需要緊急手術治療",
+   "手術中會發現闌尾在左上腹",
+   "闌尾需要切除"
+  ],
+  "answer": "BCE",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed., p507-513",
+  "images": []
+ },
+ {
+  "no": 52,
+  "stem": "八歲女童近半年來斷斷續續出現上腹痛的情況，偶爾會合併嘔吐，大多持續半天左右就自行緩解。這次出現腹痛、嘔吐、發燒、黃疸，身體診察發現上腹腫塊、腹部柔軟，請問下列何者為真？",
+  "options": [
+   "腹部超音對診斷他的疾病很有幫助",
+   "此症常合併胰臟炎",
+   "ERCP是確定疾病型態的第一選擇",
+   "應盡快執行葛西氏手術（Kasai operation）",
+   "葛西氏手術成功率約五成，若失敗則需要肝臟移植"
+  ],
+  "answer": "AB",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed. 2019, p696",
+  "images": []
+ },
+ {
+  "no": 53,
+  "stem": "兩個月大的足月產男嬰，出生體重3250g，主訴自從臍帶掉落後，肚臍一直都有分泌物，可能是什麼原因？",
+  "options": [
+   "Umbilical granuloma",
+   "Urachus",
+   "Omphalocele",
+   "Omphalomesenteric duct",
+   "Meckel diverticulum"
+  ],
+  "answer": "ABD",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed. 2019, p771",
+  "images": []
+ },
+ {
+  "no": 54,
+  "stem": "兩剛滿月的足月產女嬰，出生體重2850g，昨天開始喝完奶之後幾乎把喝的奶吐出來，吐了奶又想喝，下列哪些描述為真？",
+  "options": [
+   "嘔吐物大多含有膽汁",
+   "腹部檢查可發現右上腹香腸狀的腫塊",
+   "超音波可看到Pseudo kidney sign, target sign",
+   "目前主流治療為病灶處的肌肉切開術",
+   "此病的預後相當好，死亡率極低"
+  ],
+  "answer": "DE",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed. 2019, p478",
+  "images": []
+ },
+ {
+  "no": 55,
+  "stem": "8歲男童，昨天晚上開始持續腹痛、食慾不振，今天早上開始嘔吐、右下腹壓痛及反彈痛，診斷為急性闌尾炎，下列哪些描述為真？",
+  "options": [
+   "確立診斷的方法主要依據腹部電腦斷層",
+   "腹部電腦斷層的發現在Alvarado Score佔有很高的分數",
+   "闌尾內若有糞石，則不適合進行抗生素治療",
+   "若手術時發現腹水清澈、無膿水，手術後則不需要使用抗生素",
+   "若發現闌尾已經破裂，只能使用抗生素治療加上interval appendectomy"
+  ],
+  "answer": "CD",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed. 2019, p664",
+  "images": []
+ },
+ {
+  "no": 56,
+  "stem": "下列關於先天性巨結腸症的敘述何者為是？",
+  "options": [
+   "通常可以在產前超音波發現",
+   "常見症狀為腹脹、膽汁嘔吐",
+   "將近九成的病嬰在前24小時會有胎便延遲排出",
+   "嬰兒發生rupture appendicitis要懷疑此症",
+   "下消化道攝影一定能看到Transition zone"
+  ],
+  "answer": "BCD",
+  "ref": "Holcomb and Ashcraft's pediatric Surgery, 7th ed. 2019, p558",
+  "images": []
+ },
+ {
+  "no": 10,
+  "stem": "下述有關Wilms' tumor (nephroblastoma)之描述為正確？",
+  "options": [
+   "常以血尿表現",
+   "病理組織常見blastema, tubules與stroma的混合",
+   "建議使用腹腔鏡手術",
+   "通常需做根治性腎切除以及淋巴結廓清",
+   "Stage I已有90﹪以上存活率"
+  ],
+  "answer": "BDE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p423-435",
+  "images": []
+ },
+ {
+  "no": 5,
+  "stem": "兒童肛門廔管（fistula-in-ano）敘述何者正確？",
+  "options": [
+   "多發生於嬰兒期",
+   "兒童肛門瘻管需考慮克隆式症的可能性",
+   "Goodsell rule適用於兒童肛門廔管",
+   "嬰兒期一發現就需手術治療",
+   "大部份在一歲之後即會自癒且復發下降"
+  ],
+  "answer": "ABE",
+  "ref": "Pediatric Surgery 7th ed, Arnold G. Coran, p1318",
+  "images": []
+ },
+ {
+  "no": 57,
+  "stem": "一位2歲小朋友，右上腹痛兩天，身體檢查在該處可摸到腫塊，抽血檢查發現有黃膽指數上升，腹部超音波發現總膽管明顯擴張，請問下列何者正確？",
+  "options": [
+   "可考慮進行MRCP",
+   "診斷為膽道閉鎖",
+   "手術方式為 portoenterostomy",
+   "手術方式為 hepaticojejunostomy",
+   "手術方式為 choledochojejunostomy"
+  ],
+  "answer": "AE",
+  "ref": "Sabinston Textbook of Surgery, 21st edition, chapter 67",
+  "images": []
+ },
+ {
+  "no": 58,
+  "stem": "一位男性新生兒出生時進行身體檢查時沒有發現肛門開口，下列何項敘述正確？",
+  "options": [
+   "需立即進行肛門重建手術",
+   "需安排心臟超音波",
+   "需排除食道閉鎖之可能性",
+   "觀察是否有胎便從會陰處的瘻管排出",
+   "需立即進行大腸造瘻手術。"
+  ],
+  "answer": "BCD",
+  "ref": "Sabinston Textbook of Surgery, 21st edition, chapter 67",
+  "images": []
+ },
+ {
+  "no": 59,
+  "stem": "關於無肛症及泄殖腔異常的敘述何者正確？",
+  "options": [
+   "目前無肛症的分類為高位、中位、低位",
+   "目前無肛症是根據直腸瘻管的位置來做分類",
+   "無肛症有機會合併泌尿生殖系統異常",
+   "無肛症手術後即可完全治癒，功能和正常人一樣",
+   "泄殖腔異常是指女性的尿道、陰道及肛門開口合為一個通道。"
+  ],
+  "answer": "BCE",
+  "ref": "Sabinston Textbook of Surgery, 21st edition, chapter 67",
+  "images": []
+ },
+ {
+  "no": 60,
+  "stem": "一位2歲小女生帶至門診，主訴右側腹股溝處腫塊，無壓痛，晚上洗澡時突出很明顯，早上起床時又消失了。以下敘述何者正確？",
+  "options": [
+   "診斷為腹股溝疝氣，多為 direct type",
+   "原因為processus vaginalis閉合不全",
+   "需手術治療",
+   "常見手術方式為使用mesh加強腹壁",
+   "突出腫塊多為卵巢、輸卵管或小腸。"
+  ],
+  "answer": "BCE",
+  "ref": "Sabinston Textbook of Surgery, 21st edition, chapter 67",
+  "images": []
+ }
+]
